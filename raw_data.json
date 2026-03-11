@@ -1,0 +1,24 @@
+{
+  "google": {
+    "name": "Physio Group of Panama",
+    "category": "Clínica de fisioterapia",
+    "address": "3G9R+P4W, San Miguelito, Provincia de Panamá",
+    "phone": "383-2623",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 7 a.m. a 6 p.m., Copiar el horario de atención"
+    },
+    "rating": "",
+    "review_count": "",
+    "reviews": [],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T07:32:59.994922"
+}
